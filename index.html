@@ -1,0 +1,317 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The History of U.S. Healthcare | From Lodge Practice to State Cartel</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Hero Header */
+    header {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 88px 24px 48px;
+      text-align: center;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      line-height: 1.1;
+      margin: 0 0 22px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Sticky Map Scrollytelling Section */
+    .scrolly-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      max-width: 1320px;
+      margin: 20px auto 80px;
+      padding: 0 24px;
+      gap: 36px;
+    }
+    .sticky-map {
+      flex: 1 1 640px;
+      position: sticky;
+      top: 32px;
+      height: 76vh;
+      min-height: 460px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+    .sticky-map iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .scroll-cards {
+      flex: 1 1 360px;
+      display: flex;
+      flex-direction: column;
+      gap: 55vh;
+      padding: 15vh 0 35vh;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      padding: 26px;
+      border-radius: 10px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+    .card p { margin: 0; color: var(--text); font-size: 0.98rem; }
+
+    /* Vertical Historical Timeline Section */
+    .timeline-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px 110px;
+    }
+    .section-intro {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 64px;
+    }
+    .section-intro h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+      margin: 0 0 12px;
+    }
+    .section-intro p { color: var(--muted); margin: 0; }
+
+    .timeline {
+      position: relative;
+      padding-left: 36px;
+      border-left: 2px solid var(--border);
+    }
+    .era {
+      position: relative;
+      margin-bottom: 56px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .era:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .era::before {
+      content: "";
+      position: absolute;
+      left: -45px;
+      top: 32px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--bg);
+    }
+    .era-date {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .era h3 {
+      margin: 0 0 12px;
+      font-size: 1.4rem;
+    }
+    .era p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+    .era blockquote {
+      margin: 16px 0;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      background: rgba(255, 255, 255, 0.03);
+      font-style: italic;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .era figure {
+      margin: 18px 0 0;
+    }
+    .era img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .era figcaption {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 860px) {
+      .sticky-map { position: relative; top: 0; height: 55vh; }
+      .scroll-cards { gap: 28px; padding: 24px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="kicker">Data &amp; Institutional History</span>
+    <h1>The History of U.S. Healthcare</h1>
+    <p class="lead">
+      This is the history of healthcare in America. It was once as affordable and common for any worker as a used Toyota. A big reason it was once like that is something called fraternal societies, the organiztions that provided real, affordable insurance. Eventually, government and morally corrupt doctors protested these organizations as "evil", saying that blue collar workers should not determine the earnings of dignified doctors. Doctor licensing was made mandatory and expensive, practice regulations were tightened. Once CON laws were introduced, Insurance companies became cartelized and we are left with the dishonest, expensive, inaccessible system here today, thanks to the state and their collaborators.
+    </p>
+  </header>
+
+  <!-- PART 1: STICKY FLOURISH MAP -->
+  <section class="scrolly-wrapper">
+    <div class="sticky-map">
+      <!-- REPLACE URL BELOW WITH FLOURISH VISUALISATION URL -->
+      <iframe src="https://public.flourish.studio/story/3859993/embed" title="Global Healthcare Expenditure Per Capita (2000–2023)" loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="scroll-cards">
+      <div class="card">
+        <h2>1. The Modern U.S. Outlier</h2>
+        <p>
+          Explore the map on the left: by 2023, U.S. government per-capita healthcare spending reached <strong>$13,473</strong> --far outspending every other nation on earth. So why is reliable access not the national standard?
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Lower-Regulation Contrasts</h2>
+        <p>
+          Use the timeline slider (2000–2023) or click on a country like <strong>Mexico</strong> to compare a lower-cost, a less cartelized delivery model against the bureaucratic U.S. apparatus. Millions of Americans go to Mexico for medical care every year.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. How Did American Medicine Become Cartelized?</h2>
+        <p>
+          High prices didn't emerge from a free market. Generally omitted from the conversation is the history that voluntary mutual-aid healthcare was systematically outlawed in the early twentieth century with even more restrictions to follow.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PART 2: VERTICAL HISTORICAL TIMELINE -->
+  <section class="timeline-container">
+    <div class="section-intro">
+      <h2>From Mutual Aid to State Cartel</h2>
+      <p>Key turning points in the suppression of low-cost fraternal healthcare (1880–1943).</p>
+    </div>
+
+    <div class="timeline">
+
+      <article class="era">
+        <span class="era-date">1880s – 1910</span>
+        <h3>The Fraternal "Lodge Practice" Era</h3>
+        <p>
+          At the turn of the twentieth century, roughly one in three adult American men—alongside women's auxiliaries belonged to mutual-aid lodges. Juvenile branches for lodges were common. Lodges pooled dues to hire physicians on annual contracts, providing full primary care to working-class individuals for roughly <strong>one day's wage per year</strong>. A straightforward practice that incentivized providers to actually insure patients, and at a low cost.
+        </p>
+        
+        
+        <!--
+        <figure-->
+          <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.ebayimg.com%2Fimages%2Fg%2Flg0AAeSw2L5oRdi3%2Fs-l1600.jpg&amp;f=1&amp;nofb=1&amp;ipt=fa53133ca58d16873f3332e00680a801e5ed784764a284e8894c99d4a2b043fa&amp;ipo=images" alt="Historical fraternal lodge benefit certificate">
+<blockquote>
+          "For about a dollar or two a year—roughly a day's pay—a member received medical care for himself and his family from a physician contracted by the lodge." — Roderick T. Long, <em>How Government Solved the Health Care Crisis</em>
+        </blockquote>
+          <figcaption>Archival fraternal benefit certificate from ~1900.</figcaption></article>
+
+      <article class="era">
+        <span class="era-date">1910</span>
+        <h3>The Flexner Report &amp; Supply Restriction</h3>
+        <p>
+          Commissioned by the Carnegie Foundation in coordination with the American Medical Association (AMA), the 1910 Flexner Report condemned proprietary, lower-cost medical schools—disproportionately shutting down institutions serving working-class, rural, and Black communities. State legislatures rapidly tightened accreditation rules, cutting the number of U.S. medical schools at least <strong>in half</strong> and restricting the supply of physicians. The massive shortage was a devastating blow to both Canada and the U.S.
+        </p>
+		<img src="https://files.nc.gov/ncdcr/World-War-I/Leonard%20Medical%20School.jpg" <a="" href="https:www.dncr.nc.gov=blog=2017=10=19=leonard-medical-school-and-war">
+<figcaption> Leonard Medical School Pre 1918 Shutdown</figcaption>
+      </article>
+
+      <article class="era">
+        <span class="era-date">1910s – 1920s</span>
+        <h3>AMA Crackdowns &amp; State Licensing Bans</h3>
+        <p>
+          Established medical societies denounced lodge contracts as "ruinous competition" that depressed doctors' fees. State medical boards—staffed by AMA-aligned physicians—began revoking the medical licenses of doctors who accepted low-cost lodge retainers, while states outlawed the corporate and fraternal employment of physicians.
+        </p><img src="medical_examiner_permit.png" alt="1933 texas state board of medical examiners permit card for dr. edith m. bonnet">
+        <blockquote>
+          "Medical societies disciplined members who accepted lodge contracts, denying them hospital privileges and threatening state license revocation." — David T. Beito, <em>From Mutual Aid to the Welfare State</em>
+        </blockquote>
+        <figcaption>Permit specifies that in any prosecution for "unlawful practice of medicine" this permit cannot be used by itself as legal defense/evidence of entitlement to practice.</figcaption>
+      </article>
+
+      <article class="era">
+        <span class="era-date">1943 – 1970s</span>
+        <h3>Tax Distortions &amp; Certificate-of-Need (CON) Laws</h3>
+        <p>
+          The Stabilization Act of 1942 froze wages and the 1943 IRS ruling exempted employer-sponsored health insurance from income tax--locked Americans into expensive third-party corporate plans. Then the National Health Planning and Resources Development Act of 1974 was passed. State Certificate-of-Need (CON) laws required established incumbent hospitals to approve of new competing hostpitals before said competitors could open new clinics or buy equipment, completing the transition to the high-cost system shown on the map above.
+        </p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Hubert_H._Humphrey_Building%2C_located_at_the_foot_of_Capitol_Hill%2C_Washington%2C_D.C_LCCN2013634632.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original">
+<blockquote>Why do we have a crisis in healthcare today? Because government 'solved' the last one. -- Roderick T. Long, How Government Solved the Health Care Crisis</blockquote>
+    <figcaption>Department of Health, Education, and Welfare Headquarters who oversaw the guidelines for CON laws</figcaption>
+      </article>
+      
+
+    </div>
+  </section>
+
+  <footer>
+    Data sources: World Bank / WHO via Our World in Data (2000–2023); historical analysis adapted from David T. Beito and Roderick T. Long.
+  </footer>
+
+
+</body></html>
